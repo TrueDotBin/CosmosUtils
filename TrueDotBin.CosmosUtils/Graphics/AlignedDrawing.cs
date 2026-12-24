@@ -47,7 +47,7 @@ namespace TrueDotBin.CosmosUtils.Graphics
         public static void DrawStringAligned(this Canvas canvas, string str, TrueTypeFont font, int sizePx, Color color, Rectangle rect,
             HorizontalAlignment horizontal, VerticalAlignment vertical)
         {
-            var aligned = GetAlignmentPosition(rect, font.MeasureString(str), font.GetLineHeight(), horizontal, vertical);
+            var aligned = GetAlignmentPosition(rect, font.MeasureString(str, sizePx), font.GetLineHeight(sizePx), horizontal, vertical);
             canvas.DrawString(str, font, sizePx, color, aligned.X, aligned.Y);
         }
 
